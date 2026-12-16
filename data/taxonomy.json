@@ -1,0 +1,371 @@
+[
+ {
+  "id": "S",
+  "title": "Surveys, Position Papers and Books",
+  "short": "Surveys",
+  "color": "#5c6b88",
+  "intro": "Overviews of the field and of its neighbours: neuro-symbolic AI in general, and surveys on logical, mathematical, program, planning, causal and multimodal reasoning with foundation models.",
+  "children": [
+   {
+    "id": "S.general",
+    "title": "Neuro-Symbolic AI in General"
+   },
+   {
+    "id": "S.llm-reasoning",
+    "title": "Reasoning with Foundation Models"
+   },
+   {
+    "id": "S.formal-math",
+    "title": "Formal Mathematics, Autoformalization and Theorem Proving"
+   },
+   {
+    "id": "S.program",
+    "title": "Program Synthesis and Code Reasoning"
+   },
+   {
+    "id": "S.planning",
+    "title": "Planning and Decision Making"
+   },
+   {
+    "id": "S.kg",
+    "title": "Knowledge Graphs and Structured Knowledge"
+   },
+   {
+    "id": "S.causal",
+    "title": "Causal Reasoning"
+   },
+   {
+    "id": "S.symbolic-regression",
+    "title": "Symbolic Regression and Scientific Discovery"
+   },
+   {
+    "id": "S.tools-agents",
+    "title": "Tool Use and Agents"
+   },
+   {
+    "id": "S.multimodal",
+    "title": "Multimodal and Visual Reasoning"
+   },
+   {
+    "id": "S.other",
+    "title": "Other Surveys"
+   }
+  ]
+ },
+ {
+  "id": "H",
+  "title": "Foundations: Classic Neuro-Symbolic Learning",
+  "short": "Foundations",
+  "color": "#3d5a80",
+  "intro": "Work from before and alongside foundation models that made logic, rules and programs part of learning itself. Much of today's tool- and verifier-based work builds on these ideas.",
+  "children": [
+   {
+    "id": "H.0",
+    "title": "Historical Milestones"
+   },
+   {
+    "id": "H.1",
+    "title": "Differentiable and Probabilistic Logic Programming"
+   },
+   {
+    "id": "H.2",
+    "title": "Inductive Logic Programming and Rule Learning"
+   },
+   {
+    "id": "H.3",
+    "title": "Neuro-Symbolic Concept Learning and Visual Reasoning"
+   },
+   {
+    "id": "H.4",
+    "title": "Neural Theorem Proving and Reasoning over Knowledge Bases"
+   },
+   {
+    "id": "H.5",
+    "title": "Abductive Learning, Program Induction and Library Learning"
+   },
+   {
+    "id": "H.6",
+    "title": "Knowledge Infusion and Logic-Constrained Training"
+   },
+   {
+    "id": "H.7",
+    "title": "Neuro-Symbolic Reinforcement Learning and Programmatic Policies"
+   }
+  ]
+ },
+ {
+  "id": "R",
+  "title": "Symbolic Representations",
+  "short": "Representations",
+  "color": "#14213d",
+  "intro": "The symbolic objects that foundation models read, write and act on. They differ in what they make explicit: truth and proof, executable procedure, the structure of an environment, or the states, goals and actions of an agent.",
+  "children": [
+   {
+    "id": "R.1",
+    "title": "Formal Reasoning, Verification and Execution",
+    "children": [
+     {
+      "id": "R.1.1",
+      "title": "Propositional Logic and SAT"
+     },
+     {
+      "id": "R.1.2",
+      "title": "First-Order Logic"
+     },
+     {
+      "id": "R.1.3",
+      "title": "Higher-Order and Typed Logics"
+     },
+     {
+      "id": "R.1.4",
+      "title": "Programs"
+     }
+    ]
+   },
+   {
+    "id": "R.2",
+    "title": "Structured Environment Grounding",
+    "children": [
+     {
+      "id": "R.2.1",
+      "title": "Knowledge Graphs"
+     },
+     {
+      "id": "R.2.2",
+      "title": "Scene Graphs"
+     },
+     {
+      "id": "R.2.3",
+      "title": "Spatio-Temporal Representations"
+     },
+     {
+      "id": "R.2.4",
+      "title": "Causal and Event Representations"
+     },
+     {
+      "id": "R.2.5",
+      "title": "Executable Physical Representations"
+     }
+    ]
+   },
+   {
+    "id": "R.3",
+    "title": "States, Goals and Actions",
+    "children": [
+     {
+      "id": "R.3.1",
+      "title": "PDDL and Action Models"
+     },
+     {
+      "id": "R.3.2",
+      "title": "Constraint Satisfaction and Optimization"
+     },
+     {
+      "id": "R.3.3",
+      "title": "Symbolic State and Belief"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "A",
+  "title": "Integration Patterns",
+  "short": "Integration",
+  "color": "#e4572e",
+  "intro": "Five ways to combine a foundation model with symbolic computation, ordered by where that computation happens: inside the model's own trace, in an external engine, in a search loop, in a persistent store, or in training.",
+  "children": [
+   {
+    "id": "A.1",
+    "title": "Pattern 1 · Neural-Simulated Symbolic Reasoning",
+    "color": "#3d5a80",
+    "intro": "The model writes and follows symbolic structure in its own output, such as logical forms or structured steps, without handing execution to an external engine.",
+    "children": [
+     {
+      "id": "A.1.1",
+      "title": "From Natural Language to Explicit Symbolic Traces"
+     },
+     {
+      "id": "A.1.2",
+      "title": "Grounded Traces in Multimodal Reasoning"
+     }
+    ]
+   },
+   {
+    "id": "A.2",
+    "title": "Pattern 2 · Tool-Executed Symbolic Reasoning",
+    "color": "#e4572e",
+    "intro": "The model translates the problem into an artefact (a formula, program, query or plan specification) and an external engine computes or checks the result.",
+    "children": [
+     {
+      "id": "A.2.1",
+      "title": "Logic and Constraint Solvers"
+     },
+     {
+      "id": "A.2.2",
+      "title": "Program Execution and Tool Orchestration"
+     },
+     {
+      "id": "A.2.3",
+      "title": "Proof Assistants and Formal Verification"
+     },
+     {
+      "id": "A.2.4",
+      "title": "Structured Query Engines"
+     },
+     {
+      "id": "A.2.5",
+      "title": "Planning Engines and Replanning"
+     },
+     {
+      "id": "A.2.6",
+      "title": "Simulation, Optimization and Physical Execution"
+     }
+    ]
+   },
+   {
+    "id": "A.3",
+    "title": "Pattern 3 · Search and Discovery",
+    "color": "#2a9d8f",
+    "intro": "The model proposes many candidate symbolic objects and an evaluator scores them, so the system can search for equations, proofs or programs that no single sample would find.",
+    "children": [
+     {
+      "id": "A.3.1",
+      "title": "Symbolic Equation Discovery"
+     },
+     {
+      "id": "A.3.2",
+      "title": "Formal Proof Search"
+     },
+     {
+      "id": "A.3.3",
+      "title": "Program and Algorithm Discovery"
+     }
+    ]
+   },
+   {
+    "id": "A.4",
+    "title": "Pattern 4 · Symbolic Memory and Persistent State",
+    "color": "#c08a1e",
+    "intro": "Symbolic structures are kept across steps, tasks or episodes: stored facts, tracked state, reusable skills and lemmas, and explicit models of the environment.",
+    "children": [
+     {
+      "id": "A.4.1",
+      "title": "Declarative Knowledge Memory"
+     },
+     {
+      "id": "A.4.2",
+      "title": "Working and State Memory"
+     },
+     {
+      "id": "A.4.3",
+      "title": "Reusable Artefacts and Skills"
+     },
+     {
+      "id": "A.4.4",
+      "title": "Symbolic World Models"
+     }
+    ]
+   },
+   {
+    "id": "A.5",
+    "title": "Pattern 5 · Learning-Time Integration",
+    "color": "#7b5ea7",
+    "intro": "Symbolic checkers shape the model's weights, either as rewards during training or by filtering and generating verified training data.",
+    "children": [
+     {
+      "id": "A.5.1",
+      "title": "Learning with Symbolic Tools and Formal Environments"
+     },
+     {
+      "id": "A.5.2",
+      "title": "Verified Symbolic Data and Self-Training"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "T",
+  "title": "Tasks, Datasets and Benchmarks",
+  "short": "Benchmarks",
+  "color": "#2a9d8f",
+  "intro": "Where neuro-symbolic systems are measured. For each benchmark we note the symbolic form it uses or supports.",
+  "children": [
+   {
+    "id": "T.1",
+    "title": "Logical Inference and Consistency"
+   },
+   {
+    "id": "T.2",
+    "title": "Mathematical Problem Solving and Theorem Proving"
+   },
+   {
+    "id": "T.3",
+    "title": "Causal and Counterfactual Reasoning"
+   },
+   {
+    "id": "T.4",
+    "title": "Symbolic Regression and Scientific Law Discovery"
+   },
+   {
+    "id": "T.5",
+    "title": "Program Synthesis and Coding"
+   },
+   {
+    "id": "T.6",
+    "title": "Planning, Constraint Solving and World Modelling"
+   }
+  ]
+ },
+ {
+  "id": "P",
+  "title": "Applications",
+  "short": "Applications",
+  "color": "#c08a1e",
+  "intro": "Systems where several reasoning abilities must work together under real constraints on correctness, cost and human oversight.",
+  "children": [
+   {
+    "id": "P.1",
+    "title": "Scientific Discovery and Formal Knowledge"
+   },
+   {
+    "id": "P.2",
+    "title": "Medicine and Healthcare"
+   },
+   {
+    "id": "P.3",
+    "title": "Finance"
+   },
+   {
+    "id": "P.4",
+    "title": "Law and Regulation"
+   },
+   {
+    "id": "P.5",
+    "title": "Robotics and Embodied Agents"
+   },
+   {
+    "id": "P.6",
+    "title": "Education and Tutoring"
+   },
+   {
+    "id": "P.7",
+    "title": "Enterprise Knowledge and Structured Reasoning"
+   }
+  ]
+ },
+ {
+  "id": "F",
+  "title": "Faithfulness, Verification and Open Questions",
+  "short": "Open questions",
+  "color": "#7b5ea7",
+  "intro": "Analyses, critiques and position papers on what symbolic structure actually guarantees, when reasoning traces are faithful, and what role symbolic systems should keep as models get stronger.",
+  "children": [
+   {
+    "id": "F",
+    "title": "Analyses and Position Papers"
+   }
+  ]
+ }
+]

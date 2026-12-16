@@ -1,0 +1,452 @@
+[
+ {
+  "name": "NeSy: International Conference on Neural-Symbolic Learning and Reasoning",
+  "type": "conference",
+  "url": "https://sites.google.com/view/nesy2025",
+  "note": "Main NeSy venue (annual since 2005; conference since 2024)"
+ },
+ {
+  "name": "NeSy 2024",
+  "type": "conference",
+  "url": "https://sites.google.com/view/nesy2024",
+  "note": "NeSy 2024, Barcelona"
+ },
+ {
+  "name": "KR: Principles of Knowledge Representation and Reasoning",
+  "type": "conference",
+  "url": "https://kr.org",
+  "note": "Core KR venue"
+ },
+ {
+  "name": "AITP: Conference on Artificial Intelligence and Theorem Proving",
+  "type": "conference",
+  "url": "http://aitp-conference.org",
+  "note": "ML + formal reasoning"
+ },
+ {
+  "name": "ICAPS: International Conference on Automated Planning and Scheduling",
+  "type": "conference",
+  "url": "https://icaps-conference.org",
+  "note": "Planning venue; hosts LLM+planning workshops"
+ },
+ {
+  "name": "CICM: Conference on Intelligent Computer Mathematics",
+  "type": "conference",
+  "url": "https://cicm-conference.org",
+  "note": "Formal and computer mathematics"
+ },
+ {
+  "name": "ITP: Interactive Theorem Proving",
+  "type": "conference",
+  "url": "https://itp-conference.github.io",
+  "note": "Proof assistants"
+ },
+ {
+  "name": "Neurosymbolic Artificial Intelligence (journal)",
+  "type": "journal",
+  "url": "https://neurosymbolic-ai-journal.com",
+  "note": "Dedicated NeSy journal (IOS Press / SAGE)"
+ },
+ {
+  "name": "TGDK: Transactions on Graph Data and Knowledge",
+  "type": "journal",
+  "url": "https://www.dagstuhl.de/en/publishing/series/details/tgdk",
+  "note": "Open-access KG/LLM journal"
+ },
+ {
+  "name": "Journal of Automated Reasoning",
+  "type": "journal",
+  "url": "https://link.springer.com/journal/10817",
+  "note": "ATP and formal methods"
+ },
+ {
+  "name": "MATH-AI Workshop @ NeurIPS",
+  "type": "workshop",
+  "url": "https://mathai2024.github.io",
+  "note": "Mathematical reasoning and AI"
+ },
+ {
+  "name": "AI for Math Workshop @ ICML",
+  "type": "workshop",
+  "url": "https://sites.google.com/view/ai4mathworkshopicml2024",
+  "note": "Formal and informal math with AI"
+ },
+ {
+  "name": "PRL: Bridging the Gap Between AI Planning and Reinforcement Learning",
+  "type": "workshop",
+  "url": "https://prl-theworkshop.github.io",
+  "note": "ICAPS/IJCAI workshop series"
+ },
+ {
+  "name": "StarAI: Statistical Relational AI workshop",
+  "type": "workshop",
+  "url": "https://www.starai.org",
+  "note": "StarAI community"
+ },
+ {
+  "name": "Neuro-Symbolic AI Summer School (IBM)",
+  "type": "course",
+  "url": "https://ibm.github.io/neuro-symbolic-ai/",
+  "note": "Lectures, toolkit and LNN material"
+ },
+ {
+  "name": "Neurosymbolic Programming Summer School",
+  "type": "course",
+  "url": "https://www.neurosymbolic.org",
+  "note": "NSF Expedition 'Understanding the World Through Code'"
+ },
+ {
+  "name": "Mathematics in Lean",
+  "type": "tutorial",
+  "url": "https://leanprover-community.github.io/mathematics_in_lean/",
+  "note": "Official Mathlib tutorial"
+ },
+ {
+  "name": "Theorem Proving in Lean 4",
+  "type": "tutorial",
+  "url": "https://lean-lang.org/theorem_proving_in_lean4/",
+  "note": "Lean 4 dependent type theory"
+ },
+ {
+  "name": "Natural Number Game",
+  "type": "tutorial",
+  "url": "https://adam.math.hhu.de/#/g/leanprover-community/nng4",
+  "note": "Interactive Lean intro"
+ },
+ {
+  "name": "Planning.wiki",
+  "type": "tutorial",
+  "url": "https://planning.wiki",
+  "note": "PDDL reference guide"
+ },
+ {
+  "name": "Planning.Domains",
+  "type": "tool",
+  "url": "http://planning.domains",
+  "note": "PDDL editor, solver API and domain repository"
+ },
+ {
+  "name": "DeepProbLog",
+  "type": "library",
+  "url": "https://github.com/ML-KULeuven/deepproblog",
+  "note": "Neural probabilistic logic programming"
+ },
+ {
+  "name": "ProbLog",
+  "type": "library",
+  "url": "https://github.com/ML-KULeuven/problog",
+  "note": "Probabilistic logic programming"
+ },
+ {
+  "name": "DeepStochLog",
+  "type": "library",
+  "url": "https://github.com/ML-KULeuven/deepstochlog",
+  "note": "Neural stochastic logic programs"
+ },
+ {
+  "name": "Scallop",
+  "type": "library",
+  "url": "https://github.com/scallop-lang/scallop",
+  "note": "Differentiable Datalog with provenance semirings"
+ },
+ {
+  "name": "Logic Tensor Networks",
+  "type": "library",
+  "url": "https://github.com/logictensornetworks/logictensornetworks",
+  "note": "Real Logic in TensorFlow"
+ },
+ {
+  "name": "LTNtorch",
+  "type": "library",
+  "url": "https://github.com/tommasocarraro/LTNtorch",
+  "note": "LTN in PyTorch"
+ },
+ {
+  "name": "PyReason",
+  "type": "library",
+  "url": "https://github.com/lab-v2/pyreason",
+  "note": "Explainable temporal logic inference over graphs"
+ },
+ {
+  "name": "NeurASP",
+  "type": "library",
+  "url": "https://github.com/azreasoners/NeurASP",
+  "note": "Neural networks + answer set programs"
+ },
+ {
+  "name": "IBM LNN",
+  "type": "library",
+  "url": "https://github.com/IBM-Labs/LNN",
+  "note": "Logical Neural Networks"
+ },
+ {
+  "name": "DomiKnowS",
+  "type": "library",
+  "url": "https://github.com/HLR/DomiKnowS",
+  "note": "Declarative knowledge integration with deep learning"
+ },
+ {
+  "name": "Pylon",
+  "type": "library",
+  "url": "https://github.com/pylon-lib/pylon",
+  "note": "Constraint-based deep learning in PyTorch"
+ },
+ {
+  "name": "ABLkit",
+  "type": "library",
+  "url": "https://github.com/AbductiveLearning/ABLkit",
+  "note": "Abductive learning toolkit"
+ },
+ {
+  "name": "Popper",
+  "type": "library",
+  "url": "https://github.com/logic-and-learning-lab/Popper",
+  "note": "Inductive logic programming system"
+ },
+ {
+  "name": "PyKEEN",
+  "type": "library",
+  "url": "https://github.com/pykeen/pykeen",
+  "note": "Knowledge graph embeddings"
+ },
+ {
+  "name": "Z3",
+  "type": "library",
+  "url": "https://github.com/Z3Prover/z3",
+  "note": "SMT solver used by Logic-LM / SatLM"
+ },
+ {
+  "name": "cvc5",
+  "type": "library",
+  "url": "https://github.com/cvc5/cvc5",
+  "note": "SMT solver"
+ },
+ {
+  "name": "Vampire",
+  "type": "library",
+  "url": "https://github.com/vprover/vampire",
+  "note": "First-order ATP"
+ },
+ {
+  "name": "Prover9 / Mace4",
+  "type": "library",
+  "url": "https://www.cs.unm.edu/~mccune/prover9/",
+  "note": "FOL prover used for FOLIO / LINC"
+ },
+ {
+  "name": "Clingo (Potassco)",
+  "type": "library",
+  "url": "https://github.com/potassco/clingo",
+  "note": "Answer set programming"
+ },
+ {
+  "name": "SWI-Prolog",
+  "type": "library",
+  "url": "https://www.swi-prolog.org",
+  "note": "Prolog engine"
+ },
+ {
+  "name": "MiniZinc",
+  "type": "library",
+  "url": "https://www.minizinc.org",
+  "note": "Constraint modelling language"
+ },
+ {
+  "name": "OR-Tools",
+  "type": "library",
+  "url": "https://github.com/google/or-tools",
+  "note": "CP-SAT and MILP solvers"
+ },
+ {
+  "name": "CPMpy",
+  "type": "library",
+  "url": "https://github.com/CPMpy/cpmpy",
+  "note": "Python constraint modelling"
+ },
+ {
+  "name": "SymPy",
+  "type": "library",
+  "url": "https://github.com/sympy/sympy",
+  "note": "Computer algebra"
+ },
+ {
+  "name": "Lean 4",
+  "type": "library",
+  "url": "https://github.com/leanprover/lean4",
+  "note": "Theorem prover and programming language"
+ },
+ {
+  "name": "Mathlib4",
+  "type": "library",
+  "url": "https://github.com/leanprover-community/mathlib4",
+  "note": "Lean mathematical library"
+ },
+ {
+  "name": "LeanDojo",
+  "type": "library",
+  "url": "https://github.com/lean-dojo/LeanDojo",
+  "note": "Data extraction and interaction with Lean"
+ },
+ {
+  "name": "Lean Copilot",
+  "type": "library",
+  "url": "https://github.com/lean-dojo/LeanCopilot",
+  "note": "LLM-in-the-loop tactics for Lean"
+ },
+ {
+  "name": "Lean REPL",
+  "type": "library",
+  "url": "https://github.com/leanprover-community/repl",
+  "note": "JSON REPL for Lean 4"
+ },
+ {
+  "name": "Kimina Lean Server",
+  "type": "library",
+  "url": "https://github.com/project-numina/kimina-lean-server",
+  "note": "High-throughput Lean verification server"
+ },
+ {
+  "name": "Portal-to-ISAbelle (PISA)",
+  "type": "library",
+  "url": "https://github.com/albertqjiang/Portal-to-ISAbelle",
+  "note": "Isabelle interaction environment"
+ },
+ {
+  "name": "Coq / Rocq",
+  "type": "library",
+  "url": "https://github.com/rocq-prover/rocq",
+  "note": "Proof assistant"
+ },
+ {
+  "name": "Isabelle",
+  "type": "library",
+  "url": "https://isabelle.in.tum.de",
+  "note": "Proof assistant"
+ },
+ {
+  "name": "Dafny",
+  "type": "library",
+  "url": "https://github.com/dafny-lang/dafny",
+  "note": "Verification-aware language"
+ },
+ {
+  "name": "Verus",
+  "type": "library",
+  "url": "https://github.com/verus-lang/verus",
+  "note": "Verified Rust"
+ },
+ {
+  "name": "Fast Downward",
+  "type": "library",
+  "url": "https://github.com/aibasel/downward",
+  "note": "Classical planner"
+ },
+ {
+  "name": "VAL",
+  "type": "library",
+  "url": "https://github.com/KCL-Planning/VAL",
+  "note": "PDDL plan validator"
+ },
+ {
+  "name": "Unified Planning",
+  "type": "library",
+  "url": "https://github.com/aiplan4eu/unified-planning",
+  "note": "Python planning framework (AIPlan4EU)"
+ },
+ {
+  "name": "pddl (Python)",
+  "type": "library",
+  "url": "https://github.com/AI-Planning/pddl",
+  "note": "PDDL parser"
+ },
+ {
+  "name": "planutils",
+  "type": "library",
+  "url": "https://github.com/AI-Planning/planutils",
+  "note": "Planner installation utilities"
+ },
+ {
+  "name": "Tarski",
+  "type": "library",
+  "url": "https://github.com/aig-upf/tarski",
+  "note": "Planning problem modelling"
+ },
+ {
+  "name": "PDDLGym",
+  "type": "library",
+  "url": "https://github.com/tomsilver/pddlgym",
+  "note": "Gym environments from PDDL"
+ },
+ {
+  "name": "PySR",
+  "type": "library",
+  "url": "https://github.com/astroautomata/PySR",
+  "note": "High-performance symbolic regression"
+ },
+ {
+  "name": "Deep Symbolic Optimization",
+  "type": "library",
+  "url": "https://github.com/dso-org/deep-symbolic-optimization",
+  "note": "DSR / DSO framework"
+ },
+ {
+  "name": "LLM-SR",
+  "type": "library",
+  "url": "https://github.com/deep-symbolic-mathematics/LLM-SR",
+  "note": "LLM-guided equation discovery"
+ },
+ {
+  "name": "Logic-LLM (Logic-LM)",
+  "type": "library",
+  "url": "https://github.com/teacherpeterpan/Logic-LLM",
+  "note": "LLM + symbolic solvers reference code"
+ },
+ {
+  "name": "Awesome-LLM-Reasoning-with-NeSy",
+  "type": "community",
+  "url": "https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+  "note": "Companion list of the IJCAI 2025 NeSy-for-LLM-reasoning survey"
+ },
+ {
+  "name": "awesome-AI4Math",
+  "type": "community",
+  "url": "https://github.com/Starscream-11813/awesome-AI4Math",
+  "note": "Companion page of an AI-for-math survey (LMs, NeSy, verified reasoning)"
+ },
+ {
+  "name": "Awesome-Autoformalization",
+  "type": "community",
+  "url": "https://github.com/marcusm117/Awesome-Autoformalization",
+  "note": "Autoformalization papers and tools"
+ },
+ {
+  "name": "awesome-interactive-theorem-assistants",
+  "type": "community",
+  "url": "https://github.com/AI4Maths/awesome-interactive-theorem-assistants",
+  "note": "ITP frameworks"
+ },
+ {
+  "name": "Awesome-MCoT",
+  "type": "community",
+  "url": "https://github.com/yaotingwangofficial/Awesome-MCoT",
+  "note": "Multimodal CoT survey list"
+ },
+ {
+  "name": "awesome-neurosymbolic-ai (sciknoworg)",
+  "type": "community",
+  "url": "https://github.com/sciknoworg/awesome-neurosymbolic-ai",
+  "note": "NeSy benchmarks and datasets"
+ },
+ {
+  "name": "awesome-symbolic-regression",
+  "type": "community",
+  "url": "https://github.com/timechess/awesome-symbolic-regression",
+  "note": "SR papers, methods and benchmarks"
+ },
+ {
+  "name": "Lean Zulip",
+  "type": "community",
+  "url": "https://leanprover.zulipchat.com",
+  "note": "Lean community chat"
+ }
+]

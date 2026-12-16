@@ -1,0 +1,132 @@
+[
+ {
+  "name": "zjukg/KG-LLM-Papers",
+  "url": "https://github.com/zjukg/KG-LLM-Papers",
+  "note": "knowledge graphs and LLMs"
+ },
+ {
+  "name": "NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+  "url": "https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+  "note": "LLM reasoning with neuro-symbolic methods, organised by direction of integration"
+ },
+ {
+  "name": "samkhur006/awesome-llm-planning-reasoning",
+  "url": "https://github.com/samkhur006/awesome-llm-planning-reasoning",
+  "note": "LLM planning and reasoning, including critical evaluations"
+ },
+ {
+  "name": "ccclyu/awesome-deeplogic",
+  "url": "https://github.com/ccclyu/awesome-deeplogic",
+  "note": "deep learning with logic, mainly NLP"
+ },
+ {
+  "name": "zhaoyu-li/DL4TP",
+  "url": "https://github.com/zhaoyu-li/DL4TP",
+  "note": "deep learning for theorem proving"
+ },
+ {
+  "name": "thuwzy/Neural-Symbolic-and-Probabilistic-Logic-Papers",
+  "url": "https://github.com/thuwzy/Neural-Symbolic-and-Probabilistic-Logic-Papers",
+  "note": "classic neural-symbolic and probabilistic-logic papers"
+ },
+ {
+  "name": "AI-Planning/l2p paper feed",
+  "url": "https://ai-planning.github.io/l2p/docs/paper_feed.html",
+  "note": "LLMs for PDDL model generation (l2p paper feed)"
+ },
+ {
+  "name": "Quester-one/Awesome-LLM-Planning",
+  "url": "https://github.com/Quester-one/Awesome-LLM-Planning",
+  "note": "LLM planning methods and benchmarks"
+ },
+ {
+  "name": "Ying1123/awesome-neural-symbolic",
+  "url": "https://github.com/Ying1123/awesome-neural-symbolic",
+  "note": "classic neural-symbolic papers, talks and slides"
+ },
+ {
+  "name": "jindongli-Ai/LLM-Symbolic-Reasoning-Survey",
+  "url": "https://github.com/jindongli-Ai/LLM-Symbolic-Reasoning-Survey",
+  "note": "LLMs with formal systems: theorem proving, SAT, ASP and Prolog, planning"
+ },
+ {
+  "name": "SynaLinks/neuro-symbolic-LLMs-handbook",
+  "url": "https://github.com/SynaLinks/neuro-symbolic-LLMs-handbook",
+  "note": "practitioner resources for neuro-symbolic LLM systems"
+ },
+ {
+  "name": "wll199566/Awesome-LLM-Planning-Capability",
+  "url": "https://github.com/wll199566/Awesome-LLM-Planning-Capability",
+  "note": "planning capability of LLMs"
+ },
+ {
+  "name": "Brandonio-c/NeuroAI-Cognition-Hub",
+  "url": "https://github.com/Brandonio-c/NeuroAI-Cognition-Hub",
+  "note": "cognitive architectures and knowledge representation"
+ },
+ {
+  "name": "mattfaltyn/awesome-neuro-symbolic-ai",
+  "url": "https://github.com/mattfaltyn/awesome-neuro-symbolic-ai",
+  "note": "neuro-symbolic frameworks and software"
+ },
+ {
+  "name": "anisha2102/awesome-neuro-symbolic-ai",
+  "url": "https://github.com/anisha2102/awesome-neuro-symbolic-ai",
+  "note": "neuro-symbolic visual reasoning"
+ },
+ {
+  "name": "JGalego/awesome-vericoding",
+  "url": "https://github.com/JGalego/awesome-vericoding",
+  "note": "LLMs and formal verification of code"
+ },
+ {
+  "name": "yuan247/awesome-neurosymbolic-agents",
+  "url": "https://github.com/yuan247/awesome-neurosymbolic-agents",
+  "note": "recent neuro-symbolic agent papers with one-line notes"
+ },
+ {
+  "name": "sciknoworg/awesome-neurosymbolic-ai",
+  "url": "https://github.com/sciknoworg/awesome-neurosymbolic-ai",
+  "note": "neuro-symbolic datasets, generators and metrics"
+ },
+ {
+  "name": "csitfun/Awesome-Logical-Reasoning",
+  "url": "https://github.com/csitfun/Awesome-Logical-Reasoning",
+  "note": "logical-reasoning datasets and methods"
+ },
+ {
+  "name": "marcusm117/Awesome-Autoformalization",
+  "url": "https://github.com/marcusm117/Awesome-Autoformalization",
+  "note": "autoformalization"
+ },
+ {
+  "name": "tritrang88/awesome-llm-symbolic-reasoning",
+  "url": "https://github.com/tritrang88/awesome-llm-symbolic-reasoning",
+  "note": "keyword-based feed of new arXiv papers"
+ },
+ {
+  "name": "Starscream-11813/awesome-AI4Math",
+  "url": "https://github.com/Starscream-11813/awesome-AI4Math",
+  "note": "AI for mathematics"
+ },
+ {
+  "name": "scnu-kevinkong/awesome-formal-llm-agents",
+  "url": "https://github.com/scnu-kevinkong/awesome-formal-llm-agents",
+  "note": "formal methods for LLM agents"
+ },
+ {
+  "name": "timechess/awesome-symbolic-regression",
+  "url": "https://github.com/timechess/awesome-symbolic-regression",
+  "note": "symbolic regression"
+ },
+ {
+  "name": "h0ffmann/awesome-neurosymbolic-ai",
+  "url": "https://github.com/h0ffmann/awesome-neurosymbolic-ai",
+  "note": "neuro-symbolic tooling: frameworks, solvers, provers"
+ },
+ {
+  "name": "marcionicolau/awesome-neurosymbolic-cv",
+  "url": "https://github.com/marcionicolau/awesome-neurosymbolic-cv",
+  "note": "neuro-symbolic computer vision"
+ }
+]

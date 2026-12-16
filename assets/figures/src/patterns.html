@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--soft:#3b4766;--slate:#5c6b88;--paper:#f7f5ef;--p1:#3d5a80;--p2:#e4572e;--p3:#2a9d8f;--p4:#c08a1e;--p5:#7b5ea7}
+html,body{margin:0;background:var(--paper);width:1600px}
+body{font-family:"Libre Caslon Text",Georgia,serif;color:var(--ink);padding:44px 48px 40px;box-sizing:border-box;
+ background-image:linear-gradient(rgba(92,107,136,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(92,107,136,.07) 1px,transparent 1px);background-size:24px 24px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:26px}
+h2{font-weight:400;font-size:38px;margin:0}
+h2 em{color:var(--p2)}
+.axis{font:600 13px/1.3 "JetBrains Mono";color:var(--slate);letter-spacing:.08em;text-transform:uppercase;text-align:right}
+.axis b{color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.card{background:#fbfaf6;border:1.5px solid rgba(20,33,61,.18);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.bar{height:7px}
+.in{padding:18px 18px 18px}
+.num{font:700 13px/1 "JetBrains Mono";letter-spacing:.12em}
+h3{font-size:23px;font-weight:700;margin:8px 0 6px;line-height:1.15;min-height:54px}
+.where{font:600 12.5px/1.45 "JetBrains Mono";color:var(--soft);min-height:38px}
+svg{display:block;margin:12px auto 8px}
+.ex{border-top:1px dashed rgba(20,33,61,.25);margin-top:6px;padding-top:11px;font:500 12.5px/1.7 "JetBrains Mono";color:var(--ink)}
+.ex span{display:inline-block;border:1px solid rgba(20,33,61,.22);border-radius:6px;padding:1px 7px;margin:0 4px 5px 0;background:#fff}
+.foot{margin-top:22px;display:flex;align-items:center;gap:16px;font:600 13px "JetBrains Mono";color:var(--slate);letter-spacing:.06em}
+.grad{flex:1;height:8px;border-radius:9px;background:linear-gradient(90deg,var(--p1),var(--p2),var(--p3),var(--p4),var(--p5))}
+.mono{font-family:"JetBrains Mono"}
+</style></head><body>
+<div class="head"><h2>Five ways a foundation model meets <em>symbolic</em> computation</h2>
+<div class="axis">Organised by <b>where</b> the symbolic<br>computation happens</div></div>
+<div class="row">
+<!-- P1 -->
+<div class="card"><div class="bar" style="background:var(--p1)"></div><div class="in">
+<div class="num" style="color:var(--p1)">PATTERN 01</div><h3>Neural-simulated reasoning</h3>
+<div class="where">Inside the model's own trace; no external engine</div>
+<svg width="250" height="150" viewBox="0 0 250 150"><rect x="20" y="10" width="210" height="130" rx="16" fill="#e9eef5" stroke="#3d5a80" stroke-width="2.5"/>
+<text x="38" y="36" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#3d5a80">FOUNDATION MODEL</text>
+<g font-family="JetBrains Mono" font-size="14" fill="#14213d"><text x="40" y="66">∀x P(x) → Q(x)</text><text x="40" y="90">P(a)</text><text x="40" y="114">∴ Q(a)</text></g>
+<path d="M200 56 v62" stroke="#3d5a80" stroke-width="2" stroke-dasharray="4 4"/><circle cx="200" cy="124" r="6" fill="#3d5a80"/></svg>
+<div class="ex"><span>Symbolic CoT</span><span>Logic-of-Thought</span><span>Grounded CoT</span></div></div></div>
+<!-- P2 -->
+<div class="card"><div class="bar" style="background:var(--p2)"></div><div class="in">
+<div class="num" style="color:var(--p2)">PATTERN 02</div><h3>Tool-executed reasoning</h3>
+<div class="where">An external engine runs the artefact the model writes</div>
+<svg width="250" height="150" viewBox="0 0 250 150"><rect x="8" y="45" width="62" height="60" rx="12" fill="#fde8e1" stroke="#e4572e" stroke-width="2.5"/><text x="20" y="81" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#e4572e">FM</text>
+<path d="M72 75 h22" stroke="#14213d" stroke-width="2"/><path d="M90 70 l6 5 -6 5" fill="none" stroke="#14213d" stroke-width="2"/>
+<rect x="98" y="40" width="62" height="70" rx="6" fill="#fff" stroke="#14213d" stroke-width="2"/><g font-family="JetBrains Mono" font-size="12" fill="#14213d"><text x="106" y="62">solve(</text><text x="112" y="80">φ, C</text><text x="106" y="98">)</text></g>
+<path d="M162 75 h18" stroke="#14213d" stroke-width="2"/><path d="M176 70 l6 5 -6 5" fill="none" stroke="#14213d" stroke-width="2"/>
+<circle cx="212" cy="75" r="28" fill="#14213d"/><text x="200" y="83" font-family="JetBrains Mono" font-size="22" font-weight="700" fill="#fff">⊢</text>
+<text x="196" y="130" font-family="JetBrains Mono" font-size="11" fill="#5c6b88">solver</text></svg>
+<div class="ex"><span>Logic-LM</span><span>PAL</span><span>LLM+P</span><span>ViperGPT</span></div></div></div>
+<!-- P3 -->
+<div class="card"><div class="bar" style="background:var(--p3)"></div><div class="in">
+<div class="num" style="color:var(--p3)">PATTERN 03</div><h3>Search &amp; discovery</h3>
+<div class="where">Propose, evaluate and refine over a symbolic space</div>
+<svg width="250" height="150" viewBox="0 0 250 150"><g stroke="#2a9d8f" stroke-width="2" fill="#e3f3f1"><rect x="20" y="30" width="70" height="26" rx="5"/><rect x="26" y="62" width="70" height="26" rx="5"/><rect x="32" y="94" width="70" height="26" rx="5"/></g>
+<g font-family="JetBrains Mono" font-size="11" fill="#14213d"><text x="28" y="48">f₁(x)</text><text x="34" y="80">f₂(x)</text><text x="40" y="112">f₃(x)</text></g>
+<path d="M108 75 h40" stroke="#14213d" stroke-width="2"/><path d="M144 70 l6 5 -6 5" fill="none" stroke="#14213d" stroke-width="2"/>
+<rect x="152" y="48" width="78" height="54" rx="10" fill="#fff" stroke="#14213d" stroke-width="2"/><text x="164" y="72" font-family="JetBrains Mono" font-size="12" fill="#14213d">evaluate</text><text x="168" y="92" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#2a9d8f">✓ ✗ ✓</text>
+<path d="M190 104 C190 140, 70 145, 62 124" fill="none" stroke="#2a9d8f" stroke-width="2.2" stroke-dasharray="5 4"/><path d="M58 130 l4 -8 6 6" fill="none" stroke="#2a9d8f" stroke-width="2.2"/></svg>
+<div class="ex"><span>FunSearch</span><span>AlphaEvolve</span><span>LLM-SR</span><span>AlphaGeometry</span></div></div></div>
+<!-- P4 -->
+<div class="card"><div class="bar" style="background:var(--p4)"></div><div class="in">
+<div class="num" style="color:var(--p4)">PATTERN 04</div><h3>Symbolic memory &amp; state</h3>
+<div class="where">Facts, states, skills and world models persist across steps</div>
+<svg width="250" height="150" viewBox="0 0 250 150"><rect x="14" y="45" width="62" height="60" rx="12" fill="#f8eedb" stroke="#c08a1e" stroke-width="2.5"/><text x="26" y="81" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#c08a1e">FM</text>
+<path d="M80 66 h44 M124 84 h-44" stroke="#14213d" stroke-width="2"/><path d="M120 61 l6 5 -6 5 M84 79 l-6 5 6 5" fill="none" stroke="#14213d" stroke-width="2"/>
+<ellipse cx="180" cy="34" rx="48" ry="12" fill="#fff" stroke="#14213d" stroke-width="2"/><path d="M132 34 v82 a48 12 0 0 0 96 0 v-82" fill="#fff" stroke="#14213d" stroke-width="2"/>
+<g font-family="JetBrains Mono" font-size="11" fill="#14213d"><text x="146" y="66">at(box,A)</text><text x="146" y="86">skill:stack</text><text x="146" y="106">lemma_17</text></g></svg>
+<div class="ex"><span>GraphRAG</span><span>LEGO-Prover</span><span>Symbolic world models</span></div></div></div>
+<!-- P5 -->
+<div class="card"><div class="bar" style="background:var(--p5)"></div><div class="in">
+<div class="num" style="color:var(--p5)">PATTERN 05</div><h3>Learning-time integration</h3>
+<div class="where">Verifiers and formal data shape the weights</div>
+<svg width="250" height="150" viewBox="0 0 250 150"><rect x="16" y="40" width="80" height="70" rx="14" fill="#efe9f6" stroke="#7b5ea7" stroke-width="2.5"/><text x="30" y="70" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#7b5ea7">FM</text><text x="30" y="92" font-family="JetBrains Mono" font-size="13" fill="#14213d">θ ← θ+∇</text>
+<path d="M98 60 h50" stroke="#14213d" stroke-width="2"/><path d="M144 55 l6 5 -6 5" fill="none" stroke="#14213d" stroke-width="2"/>
+<rect x="152" y="38" width="80" height="44" rx="8" fill="#14213d"/><text x="162" y="65" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#fff">verifier</text>
+<path d="M192 84 C192 128, 120 128, 98 98" fill="none" stroke="#7b5ea7" stroke-width="2.2"/><path d="M95 106 l2 -9 8 3" fill="none" stroke="#7b5ea7" stroke-width="2.2"/><text x="138" y="134" font-family="JetBrains Mono" font-size="11" fill="#7b5ea7">reward / data</text></svg>
+<div class="ex"><span>DeepSeek-Prover</span><span>LogicReward</span><span>SynLogic</span></div></div></div>
+</div>
+<div class="foot"><span>Inference time</span><div class="grad"></div><span>Learning time</span><span style="margin-left:18px;color:var(--ink)">· patterns compose: one system may search, verify, remember and learn</span></div>
+</body></html>
